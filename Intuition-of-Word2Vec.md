@@ -3,4 +3,4 @@
 * The transformation from word to vectors is also known as **word embedding**.
 * There are two flavors in word2vec, **Continuous Bag-of-Words** or **Continuous Skip-gram(SG)**.
 * **Continuous Bag-of-Words**  attempts to guess the output (target word) from its neighboring words(context words).
-* ** Continuous Skip-gram(SG)** guesses the context words from the target word.
+* **Continuous Skip-gram(SG)** guesses the context words from the target word.
